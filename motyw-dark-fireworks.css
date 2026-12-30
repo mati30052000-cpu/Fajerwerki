@@ -1,0 +1,96 @@
+/*
+ * Dark Fireworks — motyw CSS dla n01darts
+ * Wersja bazowa: ciemna kolorystyka, złote/fioletowe akcenty.
+ * Jeśli serwis używa własnych klas, część selektorów może wymagać dopasowania.
+ */
+
+:root {
+  color-scheme: dark;
+  --df-bg: #090b13;
+  --df-panel: #111522;
+  --df-panel-2: #171d2d;
+  --df-text: #f4f2fb;
+  --df-muted: #a9abc0;
+  --df-gold: #ffbf55;
+  --df-purple: #a855f7;
+  --df-blue: #287bff;
+  --df-border: rgba(168, 85, 247, .38);
+}
+
+html, body {
+  background: var(--df-bg) !important;
+  color: var(--df-text) !important;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse at 12% 8%, rgba(255, 155, 48, .13), transparent 28%),
+    radial-gradient(ellipse at 88% 12%, rgba(168, 85, 247, .15), transparent 30%),
+    radial-gradient(ellipse at 50% 100%, rgba(40, 123, 255, .10), transparent 40%) !important;
+  background-attachment: fixed;
+}
+
+header, nav, .navbar, .topbar, .header {
+  background: rgba(9, 11, 19, .96) !important;
+  color: var(--df-text) !important;
+  border-color: var(--df-border) !important;
+}
+
+main, section, article, .container, .content, .card, .panel, .box,
+.modal-content, .dropdown-menu, fieldset {
+  background-color: var(--df-panel) !important;
+  color: var(--df-text) !important;
+  border-color: var(--df-border) !important;
+}
+
+h1, h2, h3, h4, h5, h6, p, label, span, li, td, th {
+  color: inherit;
+}
+
+a {
+  color: #8dbaff !important;
+}
+a:hover {
+  color: var(--df-gold) !important;
+}
+
+button, input[type="button"], input[type="submit"], .btn,
+[role="button"] {
+  background: linear-gradient(135deg, #195bd7, #7136b8) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 191, 85, .55) !important;
+  border-radius: 9px !important;
+  box-shadow: 0 0 14px rgba(40, 123, 255, .18);
+}
+
+input, select, textarea {
+  background: #0c1020 !important;
+  color: var(--df-text) !important;
+  border: 1px solid rgba(168, 85, 247, .55) !important;
+  border-radius: 7px !important;
+}
+
+input:focus, select:focus, textarea:focus, button:focus {
+  outline: 2px solid var(--df-gold) !important;
+  outline-offset: 2px;
+}
+
+table, th, td {
+  background-color: var(--df-panel) !important;
+  color: var(--df-text) !important;
+  border-color: rgba(168, 85, 247, .28) !important;
+}
+
+hr {
+  border-color: var(--df-border) !important;
+}
+
+::placeholder {
+  color: #858aa3 !important;
+  opacity: 1;
+}
+
+/* Subtelny złoty akcent dla wyróżnionych elementów */
+strong, b, .highlight, .active {
+  color: var(--df-gold) !important;
+}
